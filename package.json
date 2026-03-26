@@ -1,0 +1,11 @@
+{
+  "name": "my-app",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.9"
+  }
+}
